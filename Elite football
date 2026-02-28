@@ -1,0 +1,8 @@
+cd ruta/a/tu/Elite-Football
+git init
+git add .
+git commit -m "Primer commit - Tienda de camisetas de fútbol"
+git branch -M main
+git remote add origin https://github.com/fulgenml/Elite-Football.git
+git branch -M main
+git remote add origin https://github.com/fulgenml/Elite-Football.git
